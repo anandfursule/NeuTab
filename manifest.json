@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "NeuTab",
+  "description": "A Chrome New Tab bookmark manager backed by Chrome's built-in bookmarks.",
+  "version": "0.1.0",
+  "icons": {
+    "16": "icon16.png",
+    "32": "icon32.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "permissions": ["bookmarks", "storage"],
+  "chrome_url_overrides": {
+    "newtab": "NeuTab.html"
+  }
+}
